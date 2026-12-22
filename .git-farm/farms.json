@@ -1,0 +1,26 @@
+[
+  {
+    "name": "An's Valley",
+    "repo": "ancoldly/ancoldly",
+    "season": "summer",
+    "crop": "carrot",
+    "pet": "chick",
+    "game": { "placed": ["flowers", "flags", "duck", "picnic", "rainbow"], "farm": { "built": ["mill", "pier", "hive"] } }
+  },
+  {
+    "name": "Smart Food Farm",
+    "repo": "ancoldly/smart_food",
+    "season": "autumn",
+    "crop": "corn",
+    "pet": "cat",
+    "game": { "placed": ["flowers"], "farm": { "built": ["mill"] } }
+  },
+  {
+    "name": "Melo Meadow",
+    "repo": "ancoldly/melomusic",
+    "season": "winter",
+    "crop": "berry",
+    "pet": "bunny",
+    "game": { "placed": ["flags"] }
+  }
+]

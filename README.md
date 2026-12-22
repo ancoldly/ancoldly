@@ -33,6 +33,19 @@ ancoldly@github:~$ cat profile.txt
 
 ---
 
+## `> ./farm --grow`
+
+<p align="center">
+  <a href="https://github.com/ancoldly/ancoldly"><img src="./git-farm/ancoldly--ancoldly.svg" width="100%" alt="GitValley · An's Valley" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ancoldly/smart_food"><img src="./git-farm/ancoldly--smart_food.svg" width="49%" alt="GitValley · Smart Food Farm" /></a>
+  <a href="https://github.com/ancoldly/melomusic"><img src="./git-farm/ancoldly--melomusic.svg" width="49%" alt="GitValley · Melo Meadow" /></a>
+</p>
+<p align="center"><sub>🌱 Mỗi commit là một luống cây · farm by <a href="https://github.com/jity16/GitValley">GitValley</a></sub></p>
+
+---
+
 ## `> ls ./tech-stack`
 
 <p align="center">
