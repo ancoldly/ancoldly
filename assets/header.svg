@@ -103,6 +103,6 @@
   </g>
 
   <!-- title -->
-  <text x="500" y="112" text-anchor="middle" class="title" fill="url(#neon)" filter="url(#glow)">NGUYỄN HỒNG AN</text>
+  <text x="500" y="112" text-anchor="middle" class="title" fill="url(#neon)" filter="url(#glow)">NGUYEN HONG AN</text>
   <text x="500" y="150" text-anchor="middle" class="sub">&gt; full-stack &amp; mobile developer · da nang<tspan class="cursor" fill="#00f0ff">_</tspan></text>
 </svg>
