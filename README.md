@@ -21,7 +21,7 @@
 ```bash
 ancoldly@github:~$ cat profile.txt
 
-  NAME:        Nguyễn Hồng An
+  NAME:        Nguyen Hong An
   ROLE:        Full-stack & Mobile Developer
   LOCATION:    Da Nang City, Vietnam (UTC+07:00)
   STACK:       Laravel · Spring Boot · React · Flutter · Kotlin · Python
