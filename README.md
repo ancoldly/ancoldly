@@ -1,106 +1,86 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Nguyễn%20Hồng%20An&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20%26%20Mobile%20Developer%20·%20Da%20Nang%2C%20Vietnam&descAlignY=58&descSize=18&animation=fadeIn" alt="banner" />
+  <img src="./assets/header.svg" width="100%" alt="Nguyễn Hồng An — header" />
 </p>
 
-<!-- Typing SVG -->
 <p align="center">
   <a href="https://github.com/ancoldly">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+An+%F0%9F%91%8B;Web+%2B+Mobile+Developer;Laravel+%E2%80%A2+Spring+Boot+%E2%80%A2+Flutter;%22A+long+journey+begins+with+small+steps.%22" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+initializing+ancoldly.exe...;%3E+loading+modules%3A+web+%7C+mobile+%7C+backend;%3E+status%3A+always+learning+%F0%9F%9A%80;%22A+long+journey+begins+with+small+steps.%22" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ancoldly&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
-  <a href="https://github.com/ancoldly?tab=followers"><img src="https://img.shields.io/github/followers/ancoldly?label=Followers&style=for-the-badge&color=2c5364&logo=github" alt="followers" /></a>
-  <img src="https://img.shields.io/badge/Location-Da%20Nang-203a43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location" />
+  <img src="https://komarev.com/ghpvc/?username=ancoldly&label=PROFILE%20VIEWS&color=a855f7&style=for-the-badge" alt="views" />
+  <img src="https://img.shields.io/github/followers/ancoldly?label=FOLLOWERS&style=for-the-badge&color=ff2bd6&labelColor=140630&logo=github" alt="followers" />
+  <img src="https://img.shields.io/badge/LOCATION-DA%20NANG%20🇻🇳-00f0ff?style=for-the-badge&labelColor=140630" alt="location" />
 </p>
 
 ---
 
-## 🙋‍♂️ About Me
+## `> whoami`
 
-```ts
-const an = {
-  name: "Nguyễn Hồng An",
-  location: "Da Nang City, Vietnam 🇻🇳",
-  role: "Full-stack & Mobile Developer",
-  currentlyBuilding: ["smart_food — food delivery app", "melomusic — Android music app"],
-  learning: ["System design", "Clean architecture", "Cloud & DevOps"],
-  motto: "A long journey begins with small steps.",
-};
+```bash
+ancoldly@github:~$ cat profile.txt
+
+  NAME:        Nguyễn Hồng An
+  ROLE:        Full-stack & Mobile Developer
+  LOCATION:    Da Nang City, Vietnam (UTC+07:00)
+  STACK:       Laravel · Spring Boot · React · Flutter · Kotlin · Python
+  BUILDING:    smart_food (food delivery) · melomusic (Android music)
+  MOTTO:       "A long journey begins with small steps."
+
+  STATUS:      [ ONLINE ]  ▮▮▮▮▮▮▮▮▯▯  80% coffee
 ```
 
-- 🌐 Build web apps with **Laravel**, **Spring Boot** and **React**
-- 📱 Build mobile apps with **Flutter**, **Kotlin** and **Capacitor**
-- 🐍 Write backend tools & services with **Python**
-- 🎮 Enjoy socket programming side projects (a TCP caro game in Java!)
-
 ---
 
-## 🛠️ Tech Stack
+## `> ls ./tech-stack`
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,java,kotlin,python,dart,php,html,css&perline=9" alt="languages" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,laravel,spring,flutter,tailwind,bootstrap,nodejs&perline=9" alt="frameworks" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,git,github,docker,vscode,idea,androidstudio&perline=9" alt="tools" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=js,ts,java,kotlin,python,dart,php,html,css&theme=dark&perline=9" alt="languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,laravel,spring,flutter,nodejs,tailwind,bootstrap&theme=dark&perline=9" alt="frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,docker,git,github,linux,vscode,androidstudio&theme=dark&perline=9" alt="tools" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## `> ./render --contributions --3d`
 
 <p align="center">
-  <a href="https://github.com/ancoldly/smart_food"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=smart_food&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ancoldly/melomusic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=melomusic&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ancoldly/ecommerce_springboot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=ecommerce_springboot&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ancoldly/backend_laravel_ecommerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=backend_laravel_ecommerce&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ancoldly/pushanplant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=pushanplant&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ancoldly/carogame_TCP_Socket"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=carogame_TCP_Socket&theme=tokyonight&hide_border=true" /></a>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## `> top --projects`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ancoldly&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ancoldly&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ancoldly&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ancoldly&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <a href="https://github.com/ancoldly/smart_food"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=smart_food&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
+  <a href="https://github.com/ancoldly/melomusic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=melomusic&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
+  <a href="https://github.com/ancoldly/ecommerce_springboot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=ecommerce_springboot&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
+  <a href="https://github.com/ancoldly/backend_laravel_ecommerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=backend_laravel_ecommerce&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
+  <a href="https://github.com/ancoldly/pushanplant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=pushanplant&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
+  <a href="https://github.com/ancoldly/carogame_TCP_Socket"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=carogame_TCP_Socket&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+## `> stats --all`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ancoldly&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ancoldly&layout=compact&langs_count=8&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&border_color=a855f7" alt="langs" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ancoldly&background=0A0218&border=A855F7&ring=FF2BD6&fire=FF2BD6&currStreakNum=00F0FF&sideNums=00F0FF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B7FB8" alt="streak" />
+</p>
+
+---
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ancoldly/ancoldly/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ancoldly/ancoldly/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/ancoldly/ancoldly/output/github-contribution-grid-snake.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/ancoldly/ancoldly/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
----
-
-<p align="center">
-  <i>"A long journey begins with small steps."</i> 🌱
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+<p align="center"><code>> exit 0 — thanks for visiting ✦</code></p>

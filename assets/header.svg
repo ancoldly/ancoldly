@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05010f"/>
+      <stop offset="0.6" stop-color="#140630"/>
+      <stop offset="1" stop-color="#2a0a4a"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset="0.5" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#ff2bd6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2bd6"/>
+      <stop offset="1" stop-color="#ff8a00"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="floor"><rect x="0" y="200" width="1000" height="120"/></clipPath>
+    <style>
+      .grid line { stroke: #00f0ff; stroke-opacity: .45; stroke-width: 1.2; }
+      .hline { animation: move 2.4s linear infinite; }
+      @keyframes move { from { transform: translateY(0); } to { transform: translateY(24px); } }
+      .title { font: 800 56px 'Fira Code', 'JetBrains Mono', monospace; letter-spacing: 4px; }
+      .sub { font: 500 18px 'Fira Code', monospace; fill: #c4b5fd; letter-spacing: 3px; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .cube { animation: float 4s ease-in-out infinite; transform-origin: center; }
+      .cube2 { animation: float 5s ease-in-out infinite reverse; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+      .face { animation: pulse 3s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: .85; } 50% { opacity: 1; } }
+      .star { fill: #fff; animation: tw 3s ease-in-out infinite; }
+      @keyframes tw { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="320" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g>
+    <circle class="star" cx="80" cy="40" r="1.4"/>
+    <circle class="star" cx="220" cy="90" r="1" style="animation-delay:.6s"/>
+    <circle class="star" cx="340" cy="30" r="1.2" style="animation-delay:1.2s"/>
+    <circle class="star" cx="610" cy="55" r="1" style="animation-delay:.3s"/>
+    <circle class="star" cx="760" cy="25" r="1.5" style="animation-delay:1.8s"/>
+    <circle class="star" cx="900" cy="80" r="1.1" style="animation-delay:.9s"/>
+    <circle class="star" cx="950" cy="30" r="1" style="animation-delay:2.1s"/>
+    <circle class="star" cx="140" cy="140" r="1" style="animation-delay:1.5s"/>
+  </g>
+
+  <!-- retro sun -->
+  <g opacity=".55">
+    <circle cx="500" cy="200" r="95" fill="url(#sun)"/>
+    <rect x="400" y="160" width="200" height="5" fill="#140630"/>
+    <rect x="400" y="175" width="200" height="7" fill="#1c0838"/>
+    <rect x="400" y="190" width="200" height="9" fill="#230a42"/>
+  </g>
+
+  <!-- perspective grid floor -->
+  <rect x="0" y="200" width="1000" height="120" fill="#0a0218"/>
+  <g class="grid" clip-path="url(#floor)">
+    <line x1="500" y1="200" x2="-700" y2="320"/>
+    <line x1="500" y1="200" x2="-400" y2="320"/>
+    <line x1="500" y1="200" x2="-100" y2="320"/>
+    <line x1="500" y1="200" x2="150" y2="320"/>
+    <line x1="500" y1="200" x2="350" y2="320"/>
+    <line x1="500" y1="200" x2="500" y2="320"/>
+    <line x1="500" y1="200" x2="650" y2="320"/>
+    <line x1="500" y1="200" x2="850" y2="320"/>
+    <line x1="500" y1="200" x2="1100" y2="320"/>
+    <line x1="500" y1="200" x2="1400" y2="320"/>
+    <line x1="500" y1="200" x2="1700" y2="320"/>
+    <g class="hline">
+      <line x1="0" y1="180" x2="1000" y2="180"/>
+      <line x1="0" y1="204" x2="1000" y2="204"/>
+      <line x1="0" y1="228" x2="1000" y2="228"/>
+      <line x1="0" y1="252" x2="1000" y2="252"/>
+      <line x1="0" y1="276" x2="1000" y2="276"/>
+      <line x1="0" y1="300" x2="1000" y2="300"/>
+      <line x1="0" y1="324" x2="1000" y2="324"/>
+    </g>
+  </g>
+  <line x1="0" y1="200" x2="1000" y2="200" stroke="url(#neon)" stroke-width="2" filter="url(#glow)"/>
+
+  <!-- isometric cube left -->
+  <g transform="translate(120 150)">
+    <g class="cube">
+      <polygon class="face" points="0,-40 46,-17 0,6 -46,-17" fill="#00f0ff" fill-opacity=".35" stroke="#00f0ff" stroke-width="2"/>
+      <polygon points="-46,-17 0,6 0,58 -46,35" fill="#7c3aed" fill-opacity=".35" stroke="#a855f7" stroke-width="2"/>
+      <polygon points="46,-17 0,6 0,58 46,35" fill="#ff2bd6" fill-opacity=".25" stroke="#ff2bd6" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- isometric cube right -->
+  <g transform="translate(880 140) scale(.75)">
+    <g class="cube2">
+      <polygon class="face" points="0,-40 46,-17 0,6 -46,-17" fill="#ff2bd6" fill-opacity=".35" stroke="#ff2bd6" stroke-width="2"/>
+      <polygon points="-46,-17 0,6 0,58 -46,35" fill="#00f0ff" fill-opacity=".25" stroke="#00f0ff" stroke-width="2"/>
+      <polygon points="46,-17 0,6 0,58 46,35" fill="#7c3aed" fill-opacity=".35" stroke="#a855f7" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- title -->
+  <text x="500" y="112" text-anchor="middle" class="title" fill="url(#neon)" filter="url(#glow)">NGUYỄN HỒNG AN</text>
+  <text x="500" y="150" text-anchor="middle" class="sub">&gt; full-stack &amp; mobile developer · da nang<tspan class="cursor" fill="#00f0ff">_</tspan></text>
+</svg>
