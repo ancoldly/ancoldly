@@ -66,23 +66,19 @@ ancoldly@github:~$ cat profile.txt
 
 ## `> top --projects`
 
-<p align="center">
-  <a href="https://github.com/ancoldly/smart_food"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=smart_food&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
-  <a href="https://github.com/ancoldly/melomusic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=melomusic&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
-  <a href="https://github.com/ancoldly/ecommerce_springboot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=ecommerce_springboot&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
-  <a href="https://github.com/ancoldly/backend_laravel_ecommerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=backend_laravel_ecommerce&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
-  <a href="https://github.com/ancoldly/pushanplant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=pushanplant&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
-  <a href="https://github.com/ancoldly/carogame_TCP_Socket"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ancoldly&repo=carogame_TCP_Socket&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" /></a>
-</p>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**smart_food**](https://github.com/ancoldly/smart_food) | Food delivery platform for customers, merchants, shippers and admins | Flutter · Django · PostgreSQL |
+| [**melomusic**](https://github.com/ancoldly/melomusic) | Android music and podcast streaming app | Kotlin · Compose · Firebase |
+| [**pushanplant**](https://github.com/ancoldly/pushanplant) | Plant disease detection with an AI assistant | Flutter · Firebase · Gemini |
+| [**ecommerce_springboot**](https://github.com/ancoldly/ecommerce_springboot) | Online store with an admin area | Spring Boot · Thymeleaf · MySQL |
+| [**backend_laravel_ecommerce**](https://github.com/ancoldly/backend_laravel_ecommerce) | E-commerce REST API with Swagger docs | Laravel · Sanctum · MySQL |
+| [**carogame_TCP_Socket**](https://github.com/ancoldly/carogame_TCP_Socket) | Real-time two-player Caro game | Java · Swing · TCP sockets |
 
 ---
 
 ## `> stats --all`
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ancoldly&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&icon_color=ff2bd6&border_color=a855f7" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ancoldly&layout=compact&langs_count=8&bg_color=0a0218&title_color=00f0ff&text_color=c4b5fd&border_color=a855f7" alt="langs" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ancoldly&background=0A0218&border=A855F7&ring=FF2BD6&fire=FF2BD6&currStreakNum=00F0FF&sideNums=00F0FF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B7FB8" alt="streak" />
 </p>
